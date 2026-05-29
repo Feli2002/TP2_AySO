@@ -1,0 +1,17 @@
+    1  ssh-keygen
+    2  cat $HOME/.ssh/*.pub
+    3  cd 
+    4  mkdir repogit
+    5  cd repogit
+    6  git clone git@github.com:Feli2002/TP2_AySO.git
+    7  cd TP2_AySO/
+    8  lsblk
+    9  sudo pvcreate /dev/sdb /dev/sdc /dev/sdd
+   10  sudo vgcreate datos /dev/sdb /deb/sdc
+   11  sudo vgcreate datos /dev/sdb /dev/sdc
+   12  sudo vgextend datos /dev/sdd
+   13  sudo lvcreate -L 1G -n www datos
+   14  sudo lvcreate -L 4G -n salvas datos
+   15  sudo lvextend -L +1G /dev/datos/www
+   16  sudo lvextend -L +0.9G /dev/datos/www
+   17  history > history.txt
